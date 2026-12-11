@@ -88,6 +88,9 @@ main{padding:36px 0 24px}
 .inspo .play{flex:none;width:38px;height:38px;border-radius:50%;background:var(--teal);color:#fff;display:grid;place-items:center;font-size:14px}
 .inspo .sub{display:block;font-weight:400;font-size:13px;color:var(--soft)}
 .inspo .plain{display:flex;gap:14px;align-items:center;background:var(--tint);border-radius:14px;padding:14px 16px;margin-top:10px;font-weight:700}
+.player{position:relative;width:100%;max-width:360px;aspect-ratio:9/16;margin:14px auto 0;border-radius:18px;overflow:hidden;background:#000}
+.player.tt{max-width:340px;aspect-ratio:9/16;min-height:560px}
+.player iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
 .notfilm{background:#FFF6E8;border-radius:20px;padding:26px;border-top:7px solid var(--amber)}
 .notfilm h2{font-size:28px;margin-bottom:10px;color:#8A5A12}
 footer{padding:20px 0 56px;font-size:14px;color:var(--soft)}
@@ -195,7 +198,8 @@ footer .contact{border-top:2px solid #CFE6DE;padding-top:16px;margin-top:16px;fo
  <div class="card"><div class="tag">Hooks that work</div>
   <ul><li>"1 sells every 2 minutes. Let me see why."</li><li>"It has 2 applicators."</li></ul></div>
  <div class="card inspo"><div class="tag">Video inspo</div>
-  <a class="vid" href="https://drive.google.com/drive/folders/1RmU6-Ko2OA3XlM_Uz8Q6jjB8uLK1R_LH" target="_blank" rel="noopener"><span class="play">&#9654;</span><span>Peppermint Halo inspo video<span class="sub">Opens in Google Drive</span></span></a>
+  <div class="player"><iframe src="https://drive.google.com/file/d/1iQvknOoj5rMANDTj6PiDwfMCwE89Rpz9/preview" title="Peppermint Halo inspo video" allow="autoplay; fullscreen" allowfullscreen loading="lazy"></iframe></div>
+  <a class="vid" href="https://drive.google.com/drive/folders/1RmU6-Ko2OA3XlM_Uz8Q6jjB8uLK1R_LH" target="_blank" rel="noopener"><span class="play">&#9654;</span><span>Can't see the video? Open it in Google Drive</span></a>
  </div>
 </div>
 
@@ -214,8 +218,10 @@ footer .contact{border-top:2px solid #CFE6DE;padding-top:16px;margin-top:16px;fo
  </div>
  <div class="warn" style="margin-top:0"><b>Claims pending Saje approval.</b> Use the product names and the carry or gift angle. Don't reuse the Peppermint Halo proof lines for the kit.</div>
  <div class="card amber inspo"><div class="tag">Best videos for inspo</div>
-  <div class="plain"><span class="play" style="width:38px;height:38px;border-radius:50%;background:var(--teal);color:#fff;display:grid;place-items:center;font-size:14px">&#9654;</span><span>TikTok by bianca</span></div>
-  <div class="plain"><span class="play" style="width:38px;height:38px;border-radius:50%;background:var(--teal);color:#fff;display:grid;place-items:center;font-size:14px">&#9654;</span><span>TikTok by Shelby Rose Lane</span></div>
+  <div class="player tt"><iframe src="https://www.tiktok.com/embed/v2/7701361995047652622" title="TikTok by bianca" allow="fullscreen" allowfullscreen loading="lazy"></iframe></div>
+  <a class="vid" href="https://www.tiktok.com/@biancacollinss/video/7701361995047652622" target="_blank" rel="noopener"><span class="play">&#9654;</span><span>Watch on TikTok: bianca</span></a>
+  <div class="player tt"><iframe src="https://www.tiktok.com/embed/v2/7702866689075039502" title="TikTok by Shelby Rose Lane" allow="fullscreen" allowfullscreen loading="lazy"></iframe></div>
+  <a class="vid" href="https://www.tiktok.com/@shelbyroselane/video/7702866689075039502" target="_blank" rel="noopener"><span class="play">&#9654;</span><span>Watch on TikTok: Shelby Rose Lane</span></a>
  </div>
 </div>
 
