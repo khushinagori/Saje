@@ -83,6 +83,13 @@ main{padding:36px 0 24px}
 .prodhead h2{font-size:40px;line-height:1.05;margin:6px 0 4px}
 .kit{display:flex;flex-wrap:wrap;gap:10px;margin:14px 0 0}
 .kit span{background:#FBF0DE;border-radius:14px;padding:10px 16px;font-weight:700}
+.inspo a.vid{display:flex;gap:14px;align-items:center;text-decoration:none;color:var(--ink);background:var(--tint);border-radius:14px;padding:14px 16px;margin-top:10px;font-weight:700}
+.inspo a.vid:hover{background:#d6ebe3}
+.inspo .play{flex:none;width:38px;height:38px;border-radius:50%;background:var(--teal);color:#fff;display:grid;place-items:center;font-size:14px}
+.inspo .sub{display:block;font-weight:400;font-size:13px;color:var(--soft)}
+.inspo .plain{display:flex;gap:14px;align-items:center;background:var(--tint);border-radius:14px;padding:14px 16px;margin-top:10px;font-weight:700}
+.notfilm{background:#FFF6E8;border-radius:20px;padding:26px;border-top:7px solid var(--amber)}
+.notfilm h2{font-size:28px;margin-bottom:10px;color:#8A5A12}
 footer{padding:20px 0 56px;font-size:14px;color:var(--soft)}
 footer .contact{border-top:2px solid #CFE6DE;padding-top:16px;margin-top:16px;font-size:16px;color:var(--ink)}
 </style>
@@ -116,6 +123,11 @@ footer .contact{border-top:2px solid #CFE6DE;padding-top:16px;margin-top:16px;fo
  <div class="must">
   <h3>Every video must</h3>
   <ul>
+   <li>Open with an enticing hook related to the product.
+    <ul style="margin-top:6px">
+     <li>For Peppermint Halo: "This is the best-selling essential oil in Canada, and it's now here on US TikTok Shop!" This builds product credibility.</li>
+     <li>Another example: "I am a nurse, and we know the alternatives." This builds your credibility as a creator, so use it only if it applies to you.</li>
+    </ul></li>
    <li>Show Saje branding in the first 3 seconds.</li>
    <li>Be original and at least 15 seconds long.</li>
    <li>Have its Spark Ads code submitted.</li>
@@ -125,7 +137,7 @@ footer .contact{border-top:2px solid #CFE6DE;padding-top:16px;margin-top:16px;fo
  </div>
  <div class="never">
   <h2>Never say or show</h2>
-  <p style="margin:0 0 8px"><b>Words:</b> headache, migraine, tension, pain relief, cure, heal, relief, remedy, stomach upset.</p>
+  <p style="margin:0 0 8px"><b>Claims:</b> never explicitly say Saje cures, treats or medicates pain, headaches or migraines. Simply mentioning those words isn't necessarily prohibited, but don't promise they'll be fixed.</p>
   <p style="margin:0 0 8px"><b>Topics:</b> medication talk or other brands.</p>
   <p style="margin:0 0 8px"><b>Placement:</b> no rolling on temples, face or eyes.</p>
   <p style="margin:0"><b>Pricing:</b> mention a price drop only if it is live in the cart.</p>
@@ -151,6 +163,13 @@ footer .contact{border-top:2px solid #CFE6DE;padding-top:16px;margin-top:16px;fo
    </ol>
   </div>
  </div>
+ <div class="notfilm">
+  <h2>What not to film</h2>
+  <ul style="margin:0;padding-left:20px">
+   <li style="margin:6px 0">Don't focus only on discounts. We need you to talk about the product and why people need to buy it.</li>
+   <li style="margin:6px 0">We encourage videos with your face and talking points while you demo the product.</li>
+  </ul>
+ </div>
 </div>
 
 <div id="peppermint-halo" data-panel class="stack" hidden>
@@ -164,20 +183,20 @@ footer .contact{border-top:2px solid #CFE6DE;padding-top:16px;margin-top:16px;fo
   </div>
  </div>
  <div class="say">
-  <h2>Say this, word for word</h2>
+  <h2>Proven talking points</h2>
   <ol>
    <li>"1 sells every 2 minutes."</li>
    <li>"The #1 best-selling essential oil blend for 30+ years."</li>
    <li>"Canada's best-selling essential oil." <span style="font-size:14px;color:#BFE3D8">(always "Canada's")</span></li>
    <li>"Best-seller since 1992. Saje's first."</li>
-   <li>"4.6/5 from 283 reviews."</li>
-   <li>"Cooling, minty and verdant."</li>
-   <li>"0.34 fl oz, pocket-size."</li>
   </ol>
   <div class="small">Don't paraphrase the numbers.</div>
  </div>
  <div class="card"><div class="tag">Hooks that work</div>
-  <ul><li>"1 sells every 2 minutes. Let me see why."</li><li>"A $36 gift for the friend who has everything."</li></ul></div>
+  <ul><li>"1 sells every 2 minutes. Let me see why."</li><li>"It has 2 applicators."</li></ul></div>
+ <div class="card inspo"><div class="tag">Video inspo</div>
+  <a class="vid" href="https://drive.google.com/drive/folders/1RmU6-Ko2OA3XlM_Uz8Q6jjB8uLK1R_LH" target="_blank" rel="noopener"><span class="play">&#9654;</span><span>Peppermint Halo inspo video<span class="sub">Opens in Google Drive</span></span></a>
+ </div>
 </div>
 
 <div id="pocket-farmacy" data-panel class="stack" hidden>
@@ -187,13 +206,17 @@ footer .contact{border-top:2px solid #CFE6DE;padding-top:16px;margin-top:16px;fo
   <div class="chips"><span class="chip" style="background:#FBF0DE">$84</span><span class="chip" style="background:#FBF0DE">5 roll-ons, 1 case</span><span class="chip" style="background:#FBF0DE">Samples: select creators</span></div>
   <p style="margin:0;max-width:640px">Five roll-ons in one case, made for gifting and travel. Spell it <b>Farmacy</b>.</p>
  </div>
+ <div class="card amber"><div class="tag">Hooks that work</div>
+  <ul><li>"I grew up with an almond mom and this was her go-to."</li><li>"Everyone needs a holistic pocket pharmacy."</li><li>"If you're not a fan of western medicine, try this."</li><li>"Big pharma doesn't want you to know this."</li></ul></div>
  <div class="card amber"><div class="tag">Name all five roll-ons</div>
   <div class="kit"><span>Peppermint Halo</span><span>Fortify</span><span>Stress Release</span><span>Pain Release</span><span>Gutzy</span></div>
   <p style="margin:12px 0 0;font-size:14px">Gutzy is a soothing belly massage blend.</p>
  </div>
  <div class="warn" style="margin-top:0"><b>Claims pending Saje approval.</b> Use the product names and the carry or gift angle. Don't reuse the Peppermint Halo proof lines for the kit.</div>
- <div class="card amber"><div class="tag">Hooks that work</div>
-  <ul><li>"A gift for the friend who has everything. Five roll-ons in one case."</li><li>"I travel every week and this lives in my bag."</li><li>"Unboxing the Saje Pocket Farmacy and smelling all five."</li></ul></div>
+ <div class="card amber inspo"><div class="tag">Best videos for inspo</div>
+  <div class="plain"><span class="play" style="width:38px;height:38px;border-radius:50%;background:var(--teal);color:#fff;display:grid;place-items:center;font-size:14px">&#9654;</span><span>TikTok by bianca</span></div>
+  <div class="plain"><span class="play" style="width:38px;height:38px;border-radius:50%;background:var(--teal);color:#fff;display:grid;place-items:center;font-size:14px">&#9654;</span><span>TikTok by Shelby Rose Lane</span></div>
+ </div>
 </div>
 
 </main>
